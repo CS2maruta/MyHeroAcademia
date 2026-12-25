@@ -10,6 +10,16 @@
 | **S05** | **S06** | **S07** | **FINAL** |
 | [![第五季](assets/seasons/s05.jpg)](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)<br>**[第五季](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)** · 2021 | [![第六季](assets/seasons/s06.jpg)](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)<br>**[第六季](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)** · 2022 | [![第七季](assets/seasons/s07.jpg)](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)<br>**[第七季](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)** · 2024 | [![最终季](assets/seasons/s08.jpg)](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)<br>**[最终季](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)** · 2025 |
 
+### 正义使者 · 我的英雄学院之非法英雄
+
+<div align="center">
+<table><tr>
+<td align="center"><a href="03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/vigilantes/s02.jpg" width="152" alt="正义使者 第二季"><br><b>第二季</b></a> · 2026</td>
+<td align="center"><a href="03-Vigilantes/2025-04%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%B8%80%E5%AD%A3/"><img src="assets/vigilantes/s01.jpg" width="152" alt="正义使者 第一季"><br><b>第一季</b></a> · 2025</td>
+</tr></table>
+<sub><a href="https://vigilante-anime.com/">正义使者动画官网</a></sub>
+</div>
+
 ### 最终季之后 · 特别篇与短篇
 
 <div align="center">
@@ -115,15 +125,6 @@
 DBD-Raws 四部均标注为 1080p BDRip，含正片与特典映像。
 
 ## 03　正义使者 ｜ 我的英雄学院之非法英雄
-
-<div align="center">
-<table><tr>
-<td align="center"><a href="03-Vigilantes/2025-04%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%B8%80%E5%AD%A3/"><img src="assets/vigilantes/s01.jpg" width="152" alt="正义使者 第一季"><br><b>第一季</b></a> · 2025</td>
-<td align="center"><a href="03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/vigilantes/s02.jpg" width="152" alt="正义使者 第二季"><br><b>第二季</b></a> · 2026</td>
-</tr></table>
-<sub>海报来源　<a href="https://vigilante-anime.com/">正义使者动画官网</a></sub>
-</div>
-
 
 - **[第一季](03-Vigilantes/2025-04%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%B8%80%E5%AD%A3/)**　01–13 合集 · DBD-Raws · 简繁外挂
 - **[第二季](03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/)**　E01–E12 分集 · 学院部＆不鸽 · 简日内嵌
