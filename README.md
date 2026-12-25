@@ -17,6 +17,7 @@
 <td align="center"><a href="02-Movies/2018-08%20%E4%B8%A4%E4%BD%8D%E8%8B%B1%E9%9B%84/"><img width="152" src="assets/movies/m01.jpg" alt="两位英雄"><br><b>两位英雄</b></a><br>2018</td>
 <td align="center"><a href="02-Movies/2019-12%20%E8%8B%B1%E9%9B%84%E6%96%B0%E4%B8%96%E7%BA%AA/"><img width="152" src="assets/movies/m02.jpg" alt="英雄新世纪"><br><b>英雄新世纪</b></a><br>2019</td>
 <td align="center"><a href="02-Movies/2021-08%20%E4%B8%96%E7%95%8C%E8%8B%B1%E9%9B%84%E4%BB%BB%E5%8A%A1/"><img width="152" src="assets/movies/m03.jpg" alt="世界英雄任务"><br><b>世界英雄任务</b></a><br>2021</td>
+<td align="center"><a href="02-Movies/2024-08%20You%27re%20Next/"><img width="152" src="assets/movies/m04.png" alt="You're Next"><br><b>You're Next</b></a><br>2024</td>
 </tr></table>
 </div>
 
@@ -45,7 +46,7 @@
 </table>
 </div>
 
-<sub>图片来源　[More 官网](https://heroaca.com/episodes/more/ep170plus1/) · [特别短篇官网](https://www.heroaca.com/episodes/hero/iamaherotoo/) · [动画官网画廊](https://heroaca.com/gallery/)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
+<sub>图片来源　[More 官网](https://heroaca.com/episodes/more/ep170plus1/) · [特别短篇官网](https://www.heroaca.com/episodes/hero/iamaherotoo/) · [动画官网画廊](https://heroaca.com/gallery/) · [第四部海报](https://en.wikipedia.org/wiki/File:My_Hero_Academia_-_You%27re_Next.png)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
 
 共收录 **41** 个 `.torrent` 文件。点击分类、季数或片名进入目录，选中种子后点击 **Download raw file** 保存。下列集数和版本信息以发布组标注为准。
 
