@@ -10,7 +10,20 @@
 | **S05** | **S06** | **S07** | **FINAL** |
 | [![第五季](assets/seasons/s05.jpg)](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)<br>**[第五季](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)** · 2021 | [![第六季](assets/seasons/s06.jpg)](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)<br>**[第六季](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)** · 2022 | [![第七季](assets/seasons/s07.jpg)](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)<br>**[第七季](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)** · 2024 | [![最终季](assets/seasons/s08.jpg)](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)<br>**[最终季](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)** · 2025 |
 
-<sub>海报来自[动画官网画廊](https://heroaca.com/gallery/)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
+### 最终季之后 · 特别篇与短篇
+
+<table>
+<tr>
+<td width="32%" align="center"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%5B%E5%AD%A6%E9%99%A2%E9%83%A8%EF%BC%86%E4%B8%8D%E9%B8%BD%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3%20%20Boku%20no%20Hero%20Academia%20Final%20Season%20%5B12%5D%20%5B1080p%5D%20%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D%20%5B2026%E5%B9%B44%E6%9C%88%E7%95%AA%5D%20%5B%E6%8B%9B%E5%8B%9F%E6%97%B6%E8%BD%B4%5D.torrent"><img src="assets/specials/more.jpg" width="100%" alt="No.170+1 More"></a></td>
+<td width="68%" align="center"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%E7%89%B9%E5%88%A5%E7%9F%AD%E7%B7%A8%20I%20am%20a%20hero%20too/%5BANi%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%B8%E9%99%A2%20FINAL%20SEASON%20%5B%E7%89%B9%E5%88%A5%E7%AF%87%5D%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.torrent"><img src="assets/specials/hero.png" width="100%" alt="特別短編 I am a hero too"></a></td>
+</tr>
+<tr>
+<td align="center"><b>No.170+1 More</b><br>2026-05-02 · 学院部＆不鸽</td>
+<td align="center"><b>I am a hero too</b><br>2026-08-03 · ANi</td>
+</tr>
+</table>
+
+<sub>图片来源　[特别短篇官网](https://www.heroaca.com/episodes/hero/iamaherotoo/) · [动画官网画廊](https://heroaca.com/gallery/)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
 
 共收录 **41** 个 `.torrent` 文件。点击分类、季数或片名进入目录，选中种子后点击 **Download raw file** 保存。下列集数和版本信息以发布组标注为准。
 
