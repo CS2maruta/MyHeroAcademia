@@ -4,49 +4,48 @@
 
 **[正篇 · 22](01-TV/)**　 /　 **[剧场版 · 05](02-Movies/)**　 /　 **[正义使者 · 13](03-Vigilantes/)**　 /　 **[英文漫画 · 01](04-Manga/)**
 
-| S01 | S02 | S03 | S04 |
-| :---: | :---: | :---: | :---: |
-| [![第一季](assets/seasons/s01.jpg)](01-TV/2016-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%80%E5%AD%A3/)<br>**[第一季](01-TV/2016-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%80%E5%AD%A3/)** · 2016 | [![第二季](assets/seasons/s02.jpg)](01-TV/2017-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/)<br>**[第二季](01-TV/2017-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/)** · 2017 | [![第三季](assets/seasons/s03.jpg)](01-TV/2018-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%89%E5%AD%A3/)<br>**[第三季](01-TV/2018-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%89%E5%AD%A3/)** · 2018 | [![第四季](assets/seasons/s04.jpg)](01-TV/2019-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%9B%9B%E5%AD%A3/)<br>**[第四季](01-TV/2019-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%9B%9B%E5%AD%A3/)** · 2019 |
-| **S05** | **S06** | **S07** | **FINAL** |
-| [![第五季](assets/seasons/s05.jpg)](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)<br>**[第五季](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)** · 2021 | [![第六季](assets/seasons/s06.jpg)](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)<br>**[第六季](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)** · 2022 | [![第七季](assets/seasons/s07.jpg)](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)<br>**[第七季](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)** · 2024 | [![最终季](assets/seasons/s08.jpg)](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)<br>**[最终季](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)** · 2025 |
-
-### 剧场版
-
-<div align="center">
-<table><tr>
-<td align="center"><a href="02-Movies/2018-08%20%E4%B8%A4%E4%BD%8D%E8%8B%B1%E9%9B%84/"><img width="152" src="assets/movies/m01.jpg" alt="两位英雄"><br><b>两位英雄</b></a><br>2018</td>
-<td align="center"><a href="02-Movies/2019-12%20%E8%8B%B1%E9%9B%84%E6%96%B0%E4%B8%96%E7%BA%AA/"><img width="152" src="assets/movies/m02.jpg" alt="英雄新世纪"><br><b>英雄新世纪</b></a><br>2019</td>
-<td align="center"><a href="02-Movies/2021-08%20%E4%B8%96%E7%95%8C%E8%8B%B1%E9%9B%84%E4%BB%BB%E5%8A%A1/"><img width="152" src="assets/movies/m03.jpg" alt="世界英雄任务"><br><b>世界英雄任务</b></a><br>2021</td>
-<td align="center"><a href="02-Movies/2024-08%20You%27re%20Next/"><img width="152" src="assets/movies/m04.png" alt="You're Next"><br><b>You're Next</b></a><br>2024</td>
-</tr></table>
-</div>
-
-### 正义使者 · 我的英雄学院之非法英雄
-
-<div align="center">
-<table><tr>
-<td align="center"><a href="03-Vigilantes/2025-04%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%B8%80%E5%AD%A3/"><img src="assets/vigilantes/s01.jpg" width="152" alt="正义使者 第一季"><br><b>第一季</b></a> · 2025</td>
-<td align="center"><a href="03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/vigilantes/s02.jpg" width="152" alt="正义使者 第二季"><br><b>第二季</b></a> · 2026</td>
-</tr></table>
-<sub><a href="https://vigilante-anime.com/">正义使者动画官网</a></sub>
-</div>
-
-### 最终季之后 · 特别篇与短篇
-
-<div align="center">
 <table>
 <tr>
-<td align="center"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%5B%E5%AD%A6%E9%99%A2%E9%83%A8%EF%BC%86%E4%B8%8D%E9%B8%BD%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3%20%20Boku%20no%20Hero%20Academia%20Final%20Season%20%5B12%5D%20%5B1080p%5D%20%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D%20%5B2026%E5%B9%B44%E6%9C%88%E7%95%AA%5D%20%5B%E6%8B%9B%E5%8B%9F%E6%97%B6%E8%BD%B4%5D.torrent"><img width="152" src="assets/specials/more.jpg" alt="No.170+1 More"></a></td>
-<td align="center"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%E7%89%B9%E5%88%A5%E7%9F%AD%E7%B7%A8%20I%20am%20a%20hero%20too/%5BANi%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%B8%E9%99%A2%20FINAL%20SEASON%20%5B%E7%89%B9%E5%88%A5%E7%AF%87%5D%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.torrent"><img width="152" src="assets/specials/hero-card.svg" alt="I am a hero too"></a></td>
+<td width="25%" align="center" valign="top"><b>S01</b></td>
+<td width="25%" align="center" valign="top"><b>S02</b></td>
+<td width="25%" align="center" valign="top"><b>S03</b></td>
+<td width="25%" align="center" valign="top"><b>S04</b></td>
 </tr>
 <tr>
-<td align="center"><a href="https://raw.githubusercontent.com/CS2maruta/MyHeroAcademia/main/01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%5B%E5%AD%A6%E9%99%A2%E9%83%A8%EF%BC%86%E4%B8%8D%E9%B8%BD%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3%20%20Boku%20no%20Hero%20Academia%20Final%20Season%20%5B12%5D%20%5B1080p%5D%20%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D%20%5B2026%E5%B9%B44%E6%9C%88%E7%95%AA%5D%20%5B%E6%8B%9B%E5%8B%9F%E6%97%B6%E8%BD%B4%5D.torrent"><b>No.170+1 More</b></a><br>2026-05-02</td>
-<td align="center"><a href="https://raw.githubusercontent.com/CS2maruta/MyHeroAcademia/main/01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%E7%89%B9%E5%88%A5%E7%9F%AD%E7%B7%A8%20I%20am%20a%20hero%20too/%5BANi%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%B8%E9%99%A2%20FINAL%20SEASON%20%5B%E7%89%B9%E5%88%A5%E7%AF%87%5D%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.torrent"><b>I am a hero too</b></a><br>2026-08-03</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2016-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%80%E5%AD%A3/"><img src="assets/seasons/s01.jpg" width="212" alt="第一季"><br><b>第一季</b></a> · 2016</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2017-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/seasons/s02.jpg" width="212" alt="第二季"><br><b>第二季</b></a> · 2017</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2018-04%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%89%E5%AD%A3/"><img src="assets/seasons/s03.jpg" width="212" alt="第三季"><br><b>第三季</b></a> · 2018</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2019-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%9B%9B%E5%AD%A3/"><img src="assets/seasons/s04.jpg" width="212" alt="第四季"><br><b>第四季</b></a> · 2019</td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><b>S05</b></td>
+<td width="25%" align="center" valign="top"><b>S06</b></td>
+<td width="25%" align="center" valign="top"><b>S07</b></td>
+<td width="25%" align="center" valign="top"><b>FINAL</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/"><img src="assets/seasons/s05.jpg" width="212" alt="第五季"><br><b>第五季</b></a> · 2021</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/"><img src="assets/seasons/s06.jpg" width="212" alt="第六季"><br><b>第六季</b></a> · 2022</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/"><img src="assets/seasons/s07.jpg" width="212" alt="第七季"><br><b>第七季</b></a> · 2024</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/"><img src="assets/seasons/s08.jpg" width="212" alt="最终季"><br><b>最终季</b></a> · 2025</td>
+</tr>
+<tr><th colspan="4">剧场版</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="02-Movies/2018-08%20%E4%B8%A4%E4%BD%8D%E8%8B%B1%E9%9B%84/"><img width="212" src="assets/movies/m01.jpg" alt="两位英雄"><br><b>两位英雄</b></a><br>2018</td>
+<td width="25%" align="center" valign="top"><a href="02-Movies/2019-12%20%E8%8B%B1%E9%9B%84%E6%96%B0%E4%B8%96%E7%BA%AA/"><img width="212" src="assets/movies/m02.jpg" alt="英雄新世纪"><br><b>英雄新世纪</b></a><br>2019</td>
+<td width="25%" align="center" valign="top"><a href="02-Movies/2021-08%20%E4%B8%96%E7%95%8C%E8%8B%B1%E9%9B%84%E4%BB%BB%E5%8A%A1/"><img width="212" src="assets/movies/m03.jpg" alt="世界英雄任务"><br><b>世界英雄任务</b></a><br>2021</td>
+<td width="25%" align="center" valign="top"><a href="02-Movies/2024-08%20You%27re%20Next/"><img width="212" src="assets/movies/m04.png" alt="You're Next"><br><b>You're Next</b></a><br>2024</td>
+</tr>
+<tr><th colspan="2">正义使者 · 我的英雄学院之非法英雄</th><th colspan="2">最终季之后 · 特别篇与短篇</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="03-Vigilantes/2025-04%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%B8%80%E5%AD%A3/"><img src="assets/vigilantes/s01.jpg" width="212" alt="正义使者 第一季"><br><b>第一季</b></a> · 2025</td>
+<td width="25%" align="center" valign="top"><a href="03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/vigilantes/s02.jpg" width="212" alt="正义使者 第二季"><br><b>第二季</b></a> · 2026</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%5B%E5%AD%A6%E9%99%A2%E9%83%A8%EF%BC%86%E4%B8%8D%E9%B8%BD%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3%20%20Boku%20no%20Hero%20Academia%20Final%20Season%20%5B12%5D%20%5B1080p%5D%20%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D%20%5B2026%E5%B9%B44%E6%9C%88%E7%95%AA%5D%20%5B%E6%8B%9B%E5%8B%9F%E6%97%B6%E8%BD%B4%5D.torrent"><img width="212" src="assets/specials/more.jpg" alt="No.170+1 More"></a><br><a href="https://raw.githubusercontent.com/CS2maruta/MyHeroAcademia/main/01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%5B%E5%AD%A6%E9%99%A2%E9%83%A8%EF%BC%86%E4%B8%8D%E9%B8%BD%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3%20%20Boku%20no%20Hero%20Academia%20Final%20Season%20%5B12%5D%20%5B1080p%5D%20%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D%20%5B2026%E5%B9%B44%E6%9C%88%E7%95%AA%5D%20%5B%E6%8B%9B%E5%8B%9F%E6%97%B6%E8%BD%B4%5D.torrent"><b>No.170+1 More</b></a><br>2026-05-02</td>
+<td width="25%" align="center" valign="top"><a href="01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%E7%89%B9%E5%88%A5%E7%9F%AD%E7%B7%A8%20I%20am%20a%20hero%20too/%5BANi%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%B8%E9%99%A2%20FINAL%20SEASON%20%5B%E7%89%B9%E5%88%A5%E7%AF%87%5D%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.torrent"><img width="212" src="assets/specials/hero-card.svg" alt="I am a hero too"></a><br><a href="https://raw.githubusercontent.com/CS2maruta/MyHeroAcademia/main/01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/%E7%89%B9%E5%88%A5%E7%9F%AD%E7%B7%A8%20I%20am%20a%20hero%20too/%5BANi%5D%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%B8%E9%99%A2%20FINAL%20SEASON%20%5B%E7%89%B9%E5%88%A5%E7%AF%87%5D%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.torrent"><b>I am a hero too</b></a><br>2026-08-03</td>
 </tr>
 </table>
-</div>
 
-<sub>图片来源　[More 官网](https://heroaca.com/episodes/more/ep170plus1/) · [特别短篇官网](https://www.heroaca.com/episodes/hero/iamaherotoo/) · [动画官网画廊](https://heroaca.com/gallery/) · [第四部海报](https://en.wikipedia.org/wiki/File:My_Hero_Academia_-_You%27re_Next.png)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
+<sub>图片来源　[正义使者动画官网](https://vigilante-anime.com/) · [More 官网](https://heroaca.com/episodes/more/ep170plus1/) · [特别短篇官网](https://www.heroaca.com/episodes/hero/iamaherotoo/) · [动画官网画廊](https://heroaca.com/gallery/) · [第四部海报](https://en.wikipedia.org/wiki/File:My_Hero_Academia_-_You%27re_Next.png)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
 
 共收录 **41** 个 `.torrent` 文件。点击分类、季数或片名进入目录，选中种子后点击 **Download raw file** 保存。下列集数和版本信息以发布组标注为准。
 
