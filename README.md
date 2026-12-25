@@ -10,6 +10,16 @@
 | **S05** | **S06** | **S07** | **FINAL** |
 | [![第五季](assets/seasons/s05.jpg)](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)<br>**[第五季](01-TV/2021-03%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%BA%94%E5%AD%A3/)** · 2021 | [![第六季](assets/seasons/s06.jpg)](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)<br>**[第六季](01-TV/2022-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E5%85%AD%E5%AD%A3/)** · 2022 | [![第七季](assets/seasons/s07.jpg)](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)<br>**[第七季](01-TV/2024-05%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E7%AC%AC%E4%B8%83%E5%AD%A3/)** · 2024 | [![最终季](assets/seasons/s08.jpg)](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)<br>**[最终季](01-TV/2025-10%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%20%E6%9C%80%E7%BB%88%E5%AD%A3/)** · 2025 |
 
+### 剧场版
+
+<div align="center">
+<table><tr>
+<td align="center"><a href="02-Movies/2018-08%20%E4%B8%A4%E4%BD%8D%E8%8B%B1%E9%9B%84/"><img width="152" src="assets/movies/m01.jpg" alt="两位英雄"><br><b>两位英雄</b></a><br>2018</td>
+<td align="center"><a href="02-Movies/2019-12%20%E8%8B%B1%E9%9B%84%E6%96%B0%E4%B8%96%E7%BA%AA/"><img width="152" src="assets/movies/m02.jpg" alt="英雄新世纪"><br><b>英雄新世纪</b></a><br>2019</td>
+<td align="center"><a href="02-Movies/2021-08%20%E4%B8%96%E7%95%8C%E8%8B%B1%E9%9B%84%E4%BB%BB%E5%8A%A1/"><img width="152" src="assets/movies/m03.jpg" alt="世界英雄任务"><br><b>世界英雄任务</b></a><br>2021</td>
+</tr></table>
+</div>
+
 ### 正义使者 · 我的英雄学院之非法英雄
 
 <div align="center">
