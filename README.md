@@ -14,8 +14,8 @@
 
 <div align="center">
 <table><tr>
-<td align="center"><a href="03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/vigilantes/s02.jpg" width="152" alt="正义使者 第二季"><br><b>第二季</b></a> · 2026</td>
 <td align="center"><a href="03-Vigilantes/2025-04%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%B8%80%E5%AD%A3/"><img src="assets/vigilantes/s01.jpg" width="152" alt="正义使者 第一季"><br><b>第一季</b></a> · 2025</td>
+<td align="center"><a href="03-Vigilantes/2026-01%20%E6%AD%A3%E4%B9%89%E4%BD%BF%E8%80%85%20-%20%E6%88%91%E7%9A%84%E8%8B%B1%E9%9B%84%E5%AD%A6%E9%99%A2%E4%B9%8B%E9%9D%9E%E6%B3%95%E8%8B%B1%E9%9B%84%20%E7%AC%AC%E4%BA%8C%E5%AD%A3/"><img src="assets/vigilantes/s02.jpg" width="152" alt="正义使者 第二季"><br><b>第二季</b></a> · 2026</td>
 </tr></table>
 <sub><a href="https://vigilante-anime.com/">正义使者动画官网</a></sub>
 </div>
