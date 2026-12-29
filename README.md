@@ -2,7 +2,7 @@
 
 # 我的英雄学院 ｜ 动画与漫画种子收藏
 
-**[正篇 · 22](01-TV/)**　 /　 **[剧场版 · 05](02-Movies/)**　 /　 **[正义使者 · 13](03-Vigilantes/)**　 /　 **[英文漫画 · 01](04-Manga/)**
+**[正篇 · 22](01-TV/)**　 /　 **[剧场版 · 07](02-Movies/)**　 /　 **[正义使者 · 13](03-Vigilantes/)**　 /　 **[英文漫画 · 01](04-Manga/)**
 
 <table>
 <tr>
@@ -47,7 +47,7 @@
 
 <sub>图片来源　[正义使者动画官网](https://vigilante-anime.com/) · [More 官网](https://heroaca.com/episodes/more/ep170plus1/) · [特别短篇官网](https://www.heroaca.com/episodes/hero/iamaherotoo/) · [动画官网画廊](https://heroaca.com/gallery/) · [第四部海报](https://en.wikipedia.org/wiki/File:My_Hero_Academia_-_You%27re_Next.png)　© 堀越耕平／集英社・僕のヒーローアカデミア製作委員会</sub>
 
-共收录 **41** 个 `.torrent` 文件。点击分类、季数或片名进入目录，选中种子后点击 **Download raw file** 保存。下列集数和版本信息以发布组标注为准。
+共收录 **43** 个 `.torrent` 文件。点击分类、季数或片名进入目录，选中种子后点击 **Download raw file** 保存。下列集数和版本信息以发布组标注为准。
 
 <details>
 <summary><b>按日本首播与上映时间浏览动画（展开）</b></summary>
@@ -127,12 +127,27 @@
 
 | 顺序 | 片名 | 版本 |
 | :--- | :--- | :--- |
-| 01 | [两位英雄](02-Movies/2018-08%20%E4%B8%A4%E4%BD%8D%E8%8B%B1%E9%9B%84/) | DBD-Raws |
+| 01 | [两位英雄](02-Movies/2018-08%20%E4%B8%A4%E4%BD%8D%E8%8B%B1%E9%9B%84/) | **DBD-Raws（首推）** · 悠哈璃羽 · MCE v2 |
 | 02 | [英雄新世纪](02-Movies/2019-12%20%E8%8B%B1%E9%9B%84%E6%96%B0%E4%B8%96%E7%BA%AA/) | DBD-Raws |
 | 03 | [世界英雄任务](02-Movies/2021-08%20%E4%B8%96%E7%95%8C%E8%8B%B1%E9%9B%84%E4%BB%BB%E5%8A%A1/) | DBD-Raws |
 | 04 | [You're Next](02-Movies/2024-08%20You%27re%20Next/) | DBD-Raws（无字幕） · 学院部＆不鸽＆摆烂（简日内嵌） |
 
 DBD-Raws 四部均标注为 1080p BDRip，含正片与特典映像。
+
+<details>
+<summary>《两位英雄》三个版本怎么选？</summary>
+
+三版均标注为 1080p BDRip。只想看正片和双语字幕，首推 **DBD-Raws**。勾选根目录的 MKV 和对应 ASS 字幕即可，特典等附加内容可按需选择。
+
+| 版本 | 正片 / 全包 | 视频与音频标注 | 字幕与附加内容 |
+| --- | ---: | --- | --- |
+| **DBD-Raws** | 4.77 / 10.39 GiB | MKV · HEVC 10-bit · FLAC | 简日、繁日外挂，另有 9 段特典、8 段 PV、3 段菜单视频 |
+| **悠哈璃羽字幕社** | 6.11 / 6.35 GiB | MKV · x264 · FLAC、DTS-HD MA | 简日、繁日外挂，含字体包和 2 段 SP |
+| **MCE 汉化组 v2** | 2.18 / 2.18 GiB | MP4 · x264 · AAC | 标注 GB，单个文件，无独立字幕文件 |
+
+想保留 DTS-HD MA 音轨可选悠哈璃羽，空间有限可选 MCE v2。表中大小按种子文件清单统计，正片大小含音轨。不同编码和音轨会影响文件体积，未对实际画面做逐帧比较。
+
+</details>
 
 ## 03　正义使者 ｜ 我的英雄学院之非法英雄
 
